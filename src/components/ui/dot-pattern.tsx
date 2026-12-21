@@ -1,7 +1,7 @@
 'use client'
 
+import type * as React from 'react'
 import { motion } from 'motion/react'
-import * as React from 'react'
 import { useEffect, useId, useRef, useState } from 'react'
 import { cn } from '@/lib/utils'
 

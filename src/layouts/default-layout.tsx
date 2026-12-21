@@ -1,5 +1,5 @@
+import type * as React from 'react'
 import type { BuildTime, Metadata } from '@/types'
-import * as React from 'react'
 import { SiteFooter } from '@/components/site-footer'
 import { SiteHeader } from '@/components/site-header'
 
